@@ -1,0 +1,69 @@
+#body-design{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    height: 100%;
+     background-image: url("kol.jpg");
+    background-size: cover;
+    font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    height: 100vh;
+    background-position:center;
+    background-repeat:no-repeat;
+    height:100vh;
+    color:rgb(98, 6, 141);
+}
+#calculator{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    border-radius: 20px;
+    max-width: 500px;
+    overflow: hidden;
+    width: auto;
+    height: auto;
+}
+#display{
+    width: 100%;
+    padding: 20px;
+    text-align: left;
+    border: none;
+    background-color: #243865;
+    color: white;
+}
+
+#buttons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    padding: 25px;
+}
+button{
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    border: 1px solid rgba(143, 85, 225, 0.6);
+    background-color: #334155;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+}
+button:hover{
+    background-color: darkcyan;
+}
+button:hover:active{
+    background-color: #7ba0d3;
+}
+.operator-btn{
+    background-color: #ffd700;
+}
+.operator-btn:hover{
+    background-color: rgb(97, 245, 144) ;
+}
+.operator-btn:hover:active{
+    background-color: #a3db07;
+}
+
+
+

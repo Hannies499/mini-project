@@ -1,0 +1,242 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+
+    background-image:url("landing-page.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    height:100vh;
+
+    color:white;
+
+}
+
+/* Dark background */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.65);
+
+    z-index:-2;
+
+}
+
+/* Overlay */
+
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    display:none;
+
+    z-index:1;
+
+}
+
+.overlay.active{
+
+    display:block;
+
+}
+
+/* Sidebar */
+
+.sidebar{
+
+    position:fixed;
+
+    left:-270px;
+
+    top:0;
+
+    width:270px;
+
+    height:100%;
+
+    background:#202020;
+
+    transition:.4s;
+
+    z-index:2;
+
+    padding-top:20px;
+
+    box-shadow:5px 0 20px rgba(0,0,0,.5);
+
+}
+
+.sidebar.active{
+
+    left:0;
+
+}
+
+.close-btn{
+
+    float:right;
+
+    font-size:35px;
+
+    cursor:pointer;
+
+    margin-right:20px;
+
+}
+
+.sidebar h2{
+
+    text-align:center;
+
+    color:orange;
+
+    margin:60px 0 40px;
+
+}
+
+.sidebar a{
+
+    display:block;
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:18px 30px;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.sidebar a:hover{
+
+    background:orange;
+
+    padding-left:45px;
+
+}
+
+/* Header */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 40px;
+
+}
+
+.menu{
+
+    font-size:35px;
+
+    cursor:pointer;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+/* Hero */
+
+.hero{
+
+    height:85vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+.hero h1{
+
+    font-size:65px;
+
+    margin-bottom:15px;
+
+}
+
+.hero h2{
+
+    color:orange;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    max-width:600px;
+
+    line-height:1.8;
+
+    font-size:20px;
+
+    margin-bottom:35px;
+
+}
+
+.btn{
+
+    text-decoration:none;
+
+    color:white;
+
+    background:orange;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+    font-size:20px;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 20px orange;
+
+}
